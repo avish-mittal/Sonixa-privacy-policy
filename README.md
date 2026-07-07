@@ -1,6 +1,6 @@
 # Sonixa Privacy Policy
 
-**Effective Date:** July 6, 2026 99
+**Effective Date:** July 6, 2026
 
 Thank you for using **Sonixa**.
 
